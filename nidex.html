@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Guide – All in One</title>
+
+    <style>
+        /* =========================
+           COLOR VARIABLES
+        ========================= */
+        :root {
+            --color-primary: #2AB2AF;      /* Main sections / subscription box */
+            --color-accent: #C0DF34;       /* Buttons / highlights */
+            --color-background: #E5EFF5;   /* Page background */
+            --color-text-secondary: #98A6BD; /* Secondary text */
+            --color-white: #FFFFFF;        /* Cards / main text */
+        }
+
+        /* =========================
+           BASE STYLES
+        ========================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text-secondary);
+            padding: 40px;
+        }
+
+        h1, h2 {
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           CARD / SECTION
+        ========================= */
+        .card {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 30px;
+            border-radius: 16px;
+            max-width: 500px;
+            margin-bottom: 30px;
+        }
+
+        /* =========================
+           BUTTON
+        ========================= */
+        .btn {
+            background-color: var(--color-accent);
+            color: #000;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background-color: #a9c82e; /* darker green */
+        }
+
+        /* =========================
+           INFO SECTION
+        ========================= */
+        .info {
+            background-color: var(--color-white);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- <h1>🎨 Color Guide (All in One File)</h1> -->
+
+    <!-- Example Main Section -->
+    <div class="card">
+        <h2>Subscription Box</h2>
+        <!-- <p>This section uses <strong>#2AB2AF</strong> as the primary color.</p> -->
+        <button class="btn">Subscribe</button>
+    </div>
+
+    <!-- Color Usage Explanation -->
+    <!-- <div class="info">
+        <h2>Color Usage</h2>
+        <ul>
+            <li><strong>#2AB2AF</strong> → Main sections, feature boxes</li>
+            <li><strong>#C0DF34</strong> → Buttons, highlights</li>
+            <li><strong>#E5EFF5</strong> → Page background</li>
+            <li><strong>#98A6BD</strong> → Secondary text</li>
+            <li><strong>#FFFFFF</strong> → Cards and content areas</li>
+        </ul> -->
+
+        <!-- <h2>How to Find New Colors</h2>
+        <p>Search using:</p>
+        <ul>
+            <li><code>modern UI color palette</code></li>
+            <li><code>#2AB2AF color palette</code></li>
+        </ul> -->
+
+        <p>
+            Tools:
+            <strong>Coolors</strong>, <strong>Color Hunt</strong>,
+            <strong>Adobe Color</strong>
+        </p>
+
+        <p>
+            Choose <strong>darker colors</strong> for headings/borders and
+            <strong>lighter colors</strong> for hover effects or highlights.
+        </p>
+    </div>
+
+</body>
+</html>
